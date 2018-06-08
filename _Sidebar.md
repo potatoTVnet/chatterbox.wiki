@@ -1,0 +1,1 @@
+Check out this project as well: [https://github.com/Kaes3kuch3n/SimpleConsoleChat](https://github.com/Kaes3kuch3n/SimpleConsoleChat)
